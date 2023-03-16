@@ -2,9 +2,7 @@
 
 Welcome to the ThreadCSO Wiki
 
-### Ongoing discussion
-
-Ongoing discussions are 
+Ongoing discussions are [here](https://github.com/sufrin/ThreadCSO/wiki#ongoing-discussion).
 
 
 
